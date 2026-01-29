@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let numberBook = prompt("Hãy nhập số lượng sách: ");
+
+      if (numberBook >= 0 && numberBook < 10) {
+        console.log("Thư viện có ít sách");
+      } else if (numberBook > 10 && numberBook < 20) {
+        console.log("Thư viện có số lượng sách vừa đủ");
+      } else if (numberBook > 20) {
+        console.log("Thư viện có nhiều sách");
+      } else {
+        console.log("Thư viện không có sách");
+      }
+    </script>
+  </body>
+</html>

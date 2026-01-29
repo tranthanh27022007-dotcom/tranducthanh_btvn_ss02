@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let nameBook = prompt("Hãy nhập tên sách: ");
+      let namePeople = prompt("Hãy nhập tên người mượn ");
+      let liveBook = Number(
+        prompt(
+          "Hãy nhập mức độ yêu thích cuốn sách của bạn (một giá trị từ 1 đến 5, với 1 là ít thích nhất và 5 là rất thích): ",
+        ),
+      );
+
+      console.log("Tên quyển sách: ", nameBook);
+      console.log("Tên người mượn: ", namePeople);
+
+      if (liveBook > 0 && liveBook < 6) {
+        if (liveBook === 4 || liveBook === 5) {
+          console.log("Đây là cuốn sách yêu thích của bạn, hãy đọc ngay!");
+        } else if (liveBook === 3) {
+          console.log("Sách này khá ổn, có thể mượn");
+        } else {
+          console.log("Sách này bạn có thể cân nhắc mượn lại sau");
+        }
+      } else {
+        console.log(
+          "Mức độ yêu thích sách không hợp lệ! Bạn vui lòng nhập lại từ 1-5 !",
+        );
+      }
+    </script>
+  </body>
+</html>

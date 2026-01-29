@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let nameBook = prompt("Hãy nhập tên sách: ");
+      let genreBook = prompt("Hãy nhập thể loại sách: ");
+      let statusBook = prompt("Tình trạng sách (có sẵn/đã mượn): ");
+
+      console.log("Tên sách là : ", nameBook);
+
+      if (genreBook === "Khoa học" || genreBook === "Lịch sử") {
+        if (statusBook === "có sẵn") {
+          console.log("Sách này có sẵn trong thư viện");
+        } else if (statusBook === "đã mượn") {
+          console.log("Sách này đã được mượn");
+        } else {
+          console.log("Vui lòng nhập là có sẵn hoặc đã mượn!!");
+        }
+      } else if (genreBook === "Văn học" || genreBook === "Truyện") {
+        console.log("Sách này có thể đọc giải trí");
+      } else {
+        console.log("Thư viện không có thể loại này!");
+      }
+    </script>
+  </body>
+</html>
